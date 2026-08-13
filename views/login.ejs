@@ -1,0 +1,36 @@
+
+     <%- layout('layouts/boilerplate') -%>
+  <div class="row">
+    <h1 class="col-6 offset-3">Login</h1>
+    <div class="col-6 offset-3">
+        <form action="/login" method="post" class="needs-validation">
+            <div class="mb-3">
+                <label for="userame" class="form-label" >Usermane</label>
+                <input
+                 name="username"
+                 id="userame" 
+                type="text"
+                 class="form-control" 
+                 required>
+            </div>
+               
+                <div class="mb-3">
+                    <label for="password" class="form-label" >Password</label>
+                    <input
+                     name="password"
+                     id="password" 
+                    type="text"
+                     class="form-control" 
+                     required>
+            </div>
+                    <button class="btn btn-dark">Login</button>
+                     <a href="/forgot-password" class="text-decoration-none text-primary " id="forgot-password">
+      Forgot your password?
+    </a>
+
+        </form>
+    <div>
+    <div>
+   
+  
+</body>

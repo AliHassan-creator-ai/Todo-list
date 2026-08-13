@@ -1,0 +1,32 @@
+<%- layout('layouts/boilerplate') -%>
+
+<body>
+<h1 class="offset-1 ">All tasks</h1>
+<div class="row offset-1 row-cols-md-4 row-cols-sm-2 row-cols-1">
+  <% if (tasks && tasks.length > 0) { %>
+    <% tasks.forEach(task => { %>
+      <div class="card col listing-card mb-3 m-3">
+        <div class="card-body">
+          <p class="card-text"><b><%= task.title %></b></p>
+          <p><strong>Deadline:</strong> <%= task.deadline.toDateString() %></p>
+          <p><%= task.description %></p>
+        </div>
+      </div>
+    <% }) %>
+  <% } else { %>
+    <p>No tasks found.</p>
+  <% } %>
+</div>
+
+  <form action="/tasks" method="get">
+   <button id="showRules" class="btn-dark  offset-1 ">Add tasks</button>         
+</form>
+</div>
+
+
+
+</body>
+</html>
+
+  
+</body>

@@ -1,0 +1,46 @@
+<%- layout('layouts/boilerplate') -%>
+
+<body>
+<div class="row">
+    <h1 class="col-6 offset-3">Task Details</h1>
+    <div class="col-6 offset-3">
+        <form action="/tasks/addtask" method="post" class="needs-validation">
+            <div class="mb-3">
+                <label for="title" class="form-label">Task</label>
+                <input
+                    name="title"
+                    id="title"
+                    type="text"
+                    class="form-control"
+                    required>
+                <div class="valid-feedback">looks good!</div>
+            </div>
+        <div class="mb-3">
+            <label for="deadline" class="form-label">Deadline</label>
+            <input
+                type="date"
+                class="form-control"
+                id="deadline"
+                name="deadline"
+                placeholder="YYYY-MM-DD"
+                required>
+        </div>
+
+        <div class="form-floating mb-3">
+            <textarea
+                class="form-control"
+                placeholder="description"
+                name="description"
+                id="floatingTextarea2"
+                style="height: 200px"
+                required></textarea>
+            <label for="floatingTextarea2">Comments</label>
+        </div>
+
+        <button class="btn btn-dark">Add Task</button>
+    </form>
+</div>
+```
+
+</div>
+</body>
